@@ -54,7 +54,7 @@ Tools: `lce_savegame.py` (codec), `lce_recover.py` (dual-format decode), `lzxc.e
 
 ## 2. Console-exact chunk LZX (the writer fix)
 
-Build the encoder from XexTool-RE (`C:\Users\mrtit\Documents\GitHub\XexTool-RE`),
+Build the encoder from XexTool-RE (`C:\Users\mrtit\Documents\GitHub\Xbox360-Tools\XexTool-RE`),
 g++ at `C:\msys64\mingw64\bin`:
 ```
 g++ -std=c++17 -O2 -I<RE>/src lzxc.cpp <RE>/src/compress/lzx.cpp <RE>/src/compress/lzx_encode.cpp -o lzxc.exe
